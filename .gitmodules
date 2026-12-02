@@ -1,0 +1,4 @@
+[submodule "thirdparty/caravel"]
+	path = thirdparty/caravel
+	url = https://github.com/joeymeere/caravel.git
+	branch = jm/ft/native-tests

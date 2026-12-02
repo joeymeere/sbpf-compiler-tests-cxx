@@ -1,0 +1,4 @@
+/build/
+/results/
+/programs/*/build/
+.DS_Store
